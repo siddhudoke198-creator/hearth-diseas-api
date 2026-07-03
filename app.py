@@ -8,18 +8,18 @@ model = joblib.load("heart_model.joblib")
 
 class HeartData(BaseModel):
     age: float
-    sex: int
-    cp: int
+    sex: str
+    cp: str
     trestbps: float
     chol: float
-    fbs: int
-    restecg: int
+    fbs: bool
+    restecg: str
     thalach: float
-    exang: int
+    exang: bool
     oldpeak: float
-    slope: int
+    slope: str
     ca: float
-    thal: int
+    thal: str
 
 @app.post("/predict")
 def predict(data: HeartData):
