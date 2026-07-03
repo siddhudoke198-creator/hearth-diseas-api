@@ -14,7 +14,7 @@ class HeartData(BaseModel):
     chol: float
     fbs: bool
     restecg: str
-    thalach: float
+    thalch: float
     exang: bool
     oldpeak: float
     slope: str

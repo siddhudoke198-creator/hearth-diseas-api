@@ -12,7 +12,7 @@ from sklearn.metrics import accuracy_score
 df = pd.read_csv("heart_disease_uci.csv")
 
 
-df = df.drop("id", axis=1)
+df = df.drop(["id","dataset"], axis=1)
 
 df = df.fillna(df.mean(numeric_only=True))
 
@@ -59,3 +59,4 @@ if prediction[0] == 1:
     print("Heart Disease")
 else:
     print("No Heart Disease")
+
